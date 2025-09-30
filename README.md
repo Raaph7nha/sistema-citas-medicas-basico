@@ -1,1 +1,0 @@
-# sistema-citas-medicas-basico
